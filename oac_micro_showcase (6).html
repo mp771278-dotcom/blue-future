@@ -1,0 +1,1627 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Navigating the Blue Future - Taiwan OAC Showcase</title>
+    <!-- Tailwind CSS for modern premium styling -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- FontAwesome for high-quality SVG icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        navy: {
+                            900: '#06162d',
+                            800: '#0b2545',
+                            700: '#134074',
+                            600: '#1d4e89',
+                        },
+                        teal: {
+                            500: '#00a896',
+                            400: '#02c39a',
+                            300: '#f0f3f4',
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&family=Noto+Sans+TC:wght@300;400;700&display=swap');
+        body {
+            font-family: 'Inter', 'Noto Sans TC', sans-serif;
+            scroll-behavior: smooth;
+        }
+        .gradient-bg {
+            background: radial-gradient(circle at top, #134074 0%, #06162d 100%);
+        }
+        .glass-panel {
+            background: rgba(255, 255, 255, 0.03);
+            backdrop-filter: blur(12px);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+        }
+        .glass-card {
+            background: rgba(255, 255, 255, 0.05);
+            backdrop-filter: blur(8px);
+            border: 1px solid rgba(255, 255, 255, 0.08);
+            transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+        .glass-card:hover {
+            transform: translateY(-6px);
+            background: rgba(255, 255, 255, 0.08);
+            border-color: rgba(2, 195, 154, 0.4);
+            box-shadow: 0 10px 30px -10px rgba(2, 195, 154, 0.2);
+        }
+    </style>
+</head>
+<body class="bg-navy-900 text-gray-100 min-h-screen flex flex-col">
+
+    <!-- Sticky Navigation Bar -->
+    <nav class="sticky top-0 z-50 glass-panel border-b border-white/10 px-4 py-3 md:px-8">
+        <div class="max-w-7xl mx-auto flex justify-between items-center">
+            <!-- Brand Logos / Emblems -->
+            <div class="flex items-center space-x-3">
+                <div class="w-10 h-10 bg-teal-400 rounded-full flex items-center justify-center text-navy-900 font-bold text-lg shadow-lg shadow-teal-400/20">
+                    <i class="fa-solid fa-anchor"></i>
+                </div>
+                <div>
+                    <span class="text-sm tracking-wider block font-bold text-teal-400">OAC TAIWAN</span>
+                    <span class="text-xs text-gray-400 block -mt-1 font-light" id="nav-subtitle">Ocean Affairs Council</span>
+                </div>
+            </div>
+
+            <!-- Nav Links & Bilingual Button -->
+            <div class="flex items-center space-x-6">
+                <a href="#initiatives" class="hidden md:block text-sm text-gray-300 hover:text-teal-400 transition" id="nav-link-init">Initiatives</a>
+                <a href="#media-hub" class="hidden md:block text-sm text-teal-400 font-semibold hover:text-teal-300 transition" id="nav-link-media">🎬 Media Hub</a>
+                <a href="#ai-lab" class="hidden md:block text-sm text-gray-300 hover:text-teal-400 transition" id="nav-link-ai">✨ AI Lab</a>
+                <a href="#nodass" class="hidden md:block text-sm text-gray-300 hover:text-teal-400 transition" id="nav-link-data">NODASS Live</a>
+                <a href="#publications" class="hidden md:block text-sm text-gray-300 hover:text-teal-400 transition" id="nav-link-pub">Documents</a>
+                <button onclick="toggleLanguage()" class="bg-teal-400/10 hover:bg-teal-400/20 text-teal-400 px-3.5 py-1.5 rounded-full border border-teal-400/30 text-xs font-semibold tracking-wider uppercase transition">
+                    <i class="fa-solid fa-globe mr-1.5"></i> <span id="lang-btn-text">繁中</span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section (Captivating Entrance) -->
+    <header class="relative gradient-bg pt-20 pb-32 px-4 md:px-8 overflow-hidden">
+        <!-- Abstract Ocean Wave Vector SVG Background -->
+        <div class="absolute bottom-0 left-0 w-full overflow-hidden leading-[0]">
+            <svg viewBox="0 0 1200 120" preserveAspectRatio="none" class="relative block w-full h-16 text-navy-900 fill-current">
+                <path d="M321.39,56.44c58-10.79,114.16-30.13,172-41.86,82.39-16.72,168.19-17.73,250.45-.39C823.78,31,906.67,72,985.66,92.83c70.05,18.48,146.53,26.09,214.34,3V120H0V0C26.9,8.75,55.05,17,83.48,24.19,141.44,38.86,201.8,49.2,321.39,56.44Z"></path>
+            </svg>
+        </div>
+
+        <div class="max-w-4xl mx-auto text-center relative z-10">
+            <!-- Event Badge -->
+            <span class="inline-flex items-center px-3 py-1 rounded-full text-xs font-medium bg-teal-400/10 text-teal-400 border border-teal-400/20 mb-6 uppercase tracking-widest" id="hero-badge">
+                <i class="fa-solid fa-circle-dot mr-1.5 text-xs animate-pulse"></i> Global Cooperation Showcase
+            </span>
+            <h1 class="text-4xl md:text-6xl font-extrabold tracking-tight text-white mb-6 leading-tight" id="hero-title">
+                Navigating the <span class="text-transparent bg-clip-text bg-gradient-to-r from-teal-400 to-blue-400">Blue Future</span>
+            </h1>
+            <p class="text-lg md:text-xl text-gray-300 max-w-2xl mx-auto mb-10 font-light leading-relaxed" id="hero-subtitle">
+                Taiwan's comprehensive marine actions across biodiversity governance, climate action, high-tech domain awareness, and global education.
+            </p>
+            <div class="flex flex-col sm:flex-row justify-center items-center gap-4">
+                <a href="#ai-lab" class="w-full sm:w-auto bg-gradient-to-r from-teal-500 to-teal-400 hover:from-teal-400 hover:to-teal-300 text-navy-900 font-extrabold px-8 py-4 rounded-xl shadow-lg shadow-teal-400/10 transition-all text-center" id="hero-cta-ai">
+                    ✨ Try AI Innovation Lab
+                </a>
+                <a href="#initiatives" class="w-full sm:w-auto glass-card hover:bg-white/10 text-white font-medium px-8 py-4 rounded-xl transition text-center" id="hero-cta-1">
+                    Explore Initiatives
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Key Metrics Panel (Taiwan Precise High-Fidelity Stats) -->
+    <section class="max-w-7xl mx-auto w-full px-4 md:px-8 -mt-16 relative z-20">
+        <div class="grid grid-cols-2 lg:grid-cols-4 gap-4">
+            <div class="glass-panel p-6 rounded-2xl text-center shadow-xl flex flex-col justify-center">
+                <div class="text-xl sm:text-2xl lg:text-3xl font-bold text-teal-400 mb-1" id="metric-1-val">71 Areas (8.39%)</div>
+                <div class="text-[10px] sm:text-xs text-gray-400 uppercase tracking-widest" id="metric-1">Marine Protected Areas</div>
+            </div>
+            <div class="glass-panel p-6 rounded-2xl text-center shadow-xl flex flex-col justify-center">
+                <div class="text-xl sm:text-2xl lg:text-3xl font-bold text-teal-400 mb-1 tracking-tight" id="metric-2-val">18,804,622,692</div>
+                <div class="text-[10px] sm:text-xs text-gray-400 uppercase tracking-widest" id="metric-2">NODASS Data Points</div>
+            </div>
+            <div class="glass-panel p-6 rounded-2xl text-center shadow-xl flex flex-col justify-center">
+                <div class="text-xl sm:text-2xl lg:text-3xl font-bold text-teal-400 mb-1 tracking-tight" id="metric-3-val">372,367 t</div>
+                <div class="text-[10px] sm:text-xs text-gray-400 uppercase tracking-widest" id="metric-3">Marine Debris Cleared</div>
+            </div>
+            <div class="glass-panel p-6 rounded-2xl text-center shadow-xl flex flex-col justify-center">
+                <div class="text-xl sm:text-2xl lg:text-3xl font-bold text-teal-400 mb-1" id="metric-4-val">MARN</div>
+                <div class="text-[10px] sm:text-xs text-gray-400 uppercase tracking-widest" id="metric-4">Marine Animal Rescue</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Core Initiatives -->
+    <section id="initiatives" class="max-w-7xl mx-auto w-full px-4 md:px-8 py-20">
+        <div class="text-center mb-16">
+            <h2 class="text-3xl font-bold text-white mb-4" id="section-title-initiatives">Strategic Ocean Pillars</h2>
+            <div class="w-16 h-1 bg-teal-400 mx-auto rounded-full"></div>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+            <!-- Card 1: Marine Biodiversity & Climate Action (OECM & MARN) -->
+            <div class="glass-card p-8 rounded-3xl flex flex-col justify-between">
+                <div>
+                    <div class="w-12 h-12 rounded-2xl bg-emerald-500/10 flex items-center justify-center text-emerald-400 mb-6 text-xl">
+                        <i class="fa-solid fa-seedling"></i>
+                    </div>
+                    <h3 class="text-2xl font-bold text-white mb-4" id="card1-title">Marine Biodiversity, OECM & MARN</h3>
+                    <p class="text-gray-400 leading-relaxed mb-6 text-sm md:text-base" id="card1-desc">
+                        Deploying local OECMs and the Marine Animal Rescue Network (MARN) network to rescue migrating sea turtles and marine wildlife, achieving robust ecological nets matching 30x30 targets.
+                    </p>
+                </div>
+                <div class="border-t border-white/10 pt-4 flex justify-between items-center">
+                    <span class="text-xs font-semibold tracking-wider text-emerald-400 uppercase" id="card1-sub">OECM & MARN Rescue</span>
+                    <button onclick="openModal('oecm')" class="text-teal-400 hover:text-teal-300 text-sm font-semibold transition flex items-center">
+                        <span id="read-more-btn-1">Interactive Details</span> <i class="fa-solid fa-arrow-right ml-1.5 text-xs"></i>
+                    </button>
+                </div>
+            </div>
+
+            <!-- Card 2: Sustainable Fisheries & Economic Resilience -->
+            <div class="glass-card p-8 rounded-3xl flex flex-col justify-between">
+                <div>
+                    <div class="w-12 h-12 rounded-2xl bg-blue-500/10 flex items-center justify-center text-blue-400 mb-6 text-xl">
+                        <i class="fa-solid fa-ship"></i>
+                    </div>
+                    <h3 class="text-2xl font-bold text-white mb-4" id="card2-title">Sustainable Fisheries & Economic Resilience</h3>
+                    <p class="text-gray-400 leading-relaxed mb-6 text-sm md:text-base" id="card2-desc">
+                        Implementing bycatch mitigation strategies (saving birds & turtles) and ecological compensation. Upcycling 372,367+ tons of debris into standard materials under the circular economy program.
+                    </p>
+                </div>
+                <div class="border-t border-white/10 pt-4 flex justify-between items-center">
+                    <span class="text-xs font-semibold tracking-wider text-blue-400 uppercase" id="card2-sub">Indo-Pacific Debris Action</span>
+                    <button onclick="openModal('debris')" class="text-teal-400 hover:text-teal-300 text-sm font-semibold transition flex items-center">
+                        <span id="read-more-btn-2">Interactive Details</span> <i class="fa-solid fa-arrow-right ml-1.5 text-xs"></i>
+                    </button>
+                </div>
+            </div>
+
+            <!-- Card 3: Ocean Literacy & Youth Empowerment -->
+            <div class="glass-card p-8 rounded-3xl flex flex-col justify-between">
+                <div>
+                    <div class="w-12 h-12 rounded-2xl bg-purple-500/10 flex items-center justify-center text-purple-400 mb-6 text-xl">
+                        <i class="fa-solid fa-graduation-cap"></i>
+                    </div>
+                    <h3 class="text-2xl font-bold text-white mb-4" id="card3-title">Ocean Literacy & Culture</h3>
+                    <p class="text-gray-400 leading-relaxed mb-6 text-sm md:text-base" id="card3-desc">
+                        Supporting traditional maritime knowledge retention, friendly eco-tourism guidelines (whale watching), and youth incubation sandboxes aligned with UN Decade of Ocean Science.
+                    </p>
+                </div>
+                <div class="border-t border-white/10 pt-4 flex justify-between items-center">
+                    <span class="text-xs font-semibold tracking-wider text-purple-400 uppercase" id="card3-sub">Ocean Challenge & Youth</span>
+                    <button onclick="openModal('challenge')" class="text-teal-400 hover:text-teal-300 text-sm font-semibold transition flex items-center">
+                        <span id="read-more-btn-3">Interactive Details</span> <i class="fa-solid fa-arrow-right ml-1.5 text-xs"></i>
+                    </button>
+                </div>
+            </div>
+
+            <!-- Card 4: Smart Maritime Domain Awareness -->
+            <div class="glass-card p-8 rounded-3xl flex flex-col justify-between">
+                <div>
+                    <div class="w-12 h-12 rounded-2xl bg-amber-500/10 flex items-center justify-center text-amber-400 mb-6 text-xl">
+                        <i class="fa-solid fa-microchip"></i>
+                    </div>
+                    <h3 class="text-2xl font-bold text-white mb-4" id="card4-title">Smart Maritime Domain Awareness (MDA)</h3>
+                    <p class="text-gray-400 leading-relaxed mb-6 text-sm md:text-base" id="card4-desc">
+                        Leveraging eDNA sampling, satellite telemetry, and AI systems via the NODASS digital twin. Overcoming emergency marine oil spills, handling 20+ grounding incidents in 2024.
+                    </p>
+                </div>
+                <div class="border-t border-white/10 pt-4 flex justify-between items-center">
+                    <span class="text-xs font-semibold tracking-wider text-amber-400 uppercase" id="card4-sub">AI & NODASS Digital Twin</span>
+                    <button onclick="openModal('mda')" class="text-teal-400 hover:text-teal-300 text-sm font-semibold transition flex items-center">
+                        <span id="read-more-btn-4">Interactive Details</span> <i class="fa-solid fa-arrow-right ml-1.5 text-xs"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- NEW: OCA International Media Center (Featuring 4 High-Quality English Animations) -->
+    <section id="media-hub" class="max-w-7xl mx-auto w-full px-4 md:px-8 py-16 bg-navy-800/20 rounded-3xl border border-white/5">
+        <div class="text-center mb-12">
+            <span class="text-xs font-bold tracking-widest text-teal-400 uppercase" id="media-badge">Official English Animations & Guides</span>
+            <h2 class="text-3xl font-bold text-white mt-2 mb-4" id="media-title">OCA International Media Hub</h2>
+            <div class="w-16 h-1 bg-gradient-to-r from-teal-400 to-blue-500 mx-auto rounded-full"></div>
+            <p class="text-gray-400 max-w-2xl mx-auto mt-4 text-sm font-light" id="media-subtitle">
+                Explore Taiwan's ocean conservation actions through award-winning animation series, recycling tutorials, and wildlife protection briefings.
+            </p>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+            <!-- Video 1: Star Giant by the Sea -->
+            <div class="glass-card rounded-2xl overflow-hidden flex flex-col justify-between">
+                <div class="relative group">
+                    <img src="https://placehold.co/600x340/0b2545/02c39a?text=Star+Giant+by+the+Sea" class="w-full h-auto object-cover" alt="Star Giant" onerror="this.src='https://placehold.co/600x340/0b2545/02c39a?text=Star+Giant+by+the+Sea'">
+                    <a href="https://www.youtube.com/watch?v=TWX-6kQRCtE&t=197s" target="_blank" class="absolute inset-0 bg-navy-900/60 opacity-0 group-hover:opacity-100 flex items-center justify-center transition duration-300">
+                        <i class="fa-solid fa-circle-play text-5xl text-teal-400 drop-shadow-lg"></i>
+                    </a>
+                </div>
+                <div class="p-5 flex-grow flex flex-col justify-between">
+                    <div>
+                        <h4 class="text-sm font-bold text-white mb-2" id="v1-title">Star Giant by the Sea</h4>
+                        <p class="text-xs text-gray-400 font-light line-clamp-3" id="v1-desc">Crown-of-thorns starfish removal efforts and reef monitoring systems protecting biodiverse corals.</p>
+                    </div>
+                    <a href="https://www.youtube.com/watch?v=TWX-6kQRCtE&t=197s" target="_blank" class="mt-4 inline-flex items-center text-xs text-teal-400 font-semibold hover:text-teal-300">
+                        Watch Animation <i class="fa-solid fa-arrow-up-right-from-square ml-1.5 text-[10px]"></i>
+                    </a>
+                </div>
+            </div>
+
+            <!-- Video 2: Fishing Net Recycling Tutorial -->
+            <div class="glass-card rounded-2xl overflow-hidden flex flex-col justify-between">
+                <div class="relative group">
+                    <img src="https://placehold.co/600x340/0b2545/02c39a?text=Net+Recycling+Tutorial" class="w-full h-auto object-cover" alt="Recycling Net">
+                    <a href="https://www.youtube.com/watch?v=ALX_7Xp5rEc&t=1s" target="_blank" class="absolute inset-0 bg-navy-900/60 opacity-0 group-hover:opacity-100 flex items-center justify-center transition duration-300">
+                        <i class="fa-solid fa-circle-play text-5xl text-teal-400 drop-shadow-lg"></i>
+                    </a>
+                </div>
+                <div class="p-5 flex-grow flex flex-col justify-between">
+                    <div>
+                        <h4 class="text-sm font-bold text-white mb-2" id="v2-title">Fishing Net Recycling Tutorial</h4>
+                        <p class="text-xs text-gray-400 font-light line-clamp-3" id="v2-desc">A step-by-step practical demonstration on turning discarded marine ghost nets into industrial gold.</p>
+                    </div>
+                    <a href="https://www.youtube.com/watch?v=ALX_7Xp5rEc&t=1s" target="_blank" class="mt-4 inline-flex items-center text-xs text-teal-400 font-semibold hover:text-teal-300">
+                        Watch Tutorial <i class="fa-solid fa-arrow-up-right-from-square ml-1.5 text-[10px]"></i>
+                    </a>
+                </div>
+            </div>
+
+            <!-- Video 3: It's Really Different Here -->
+            <div class="glass-card rounded-2xl overflow-hidden flex flex-col justify-between">
+                <div class="relative group">
+                    <img src="https://placehold.co/600x340/0b2545/02c39a?text=It's+Really+Different+Here" class="w-full h-auto object-cover" alt="Different Here">
+                    <a href="https://www.youtube.com/watch?v=i_EvGZbq_qw&t=125s" target="_blank" class="absolute inset-0 bg-navy-900/60 opacity-0 group-hover:opacity-100 flex items-center justify-center transition duration-300">
+                        <i class="fa-solid fa-circle-play text-5xl text-teal-400 drop-shadow-lg"></i>
+                    </a>
+                </div>
+                <div class="p-5 flex-grow flex flex-col justify-between">
+                    <div>
+                        <h4 class="text-sm font-bold text-white mb-2" id="v3-title">It's Really Different Here</h4>
+                        <p class="text-xs text-gray-400 font-light line-clamp-3" id="v3-desc">Educational animation highlighting Little Tern migratory nesting protections on Taiwan's beaches.</p>
+                    </div>
+                    <a href="https://www.youtube.com/watch?v=i_EvGZbq_qw&t=125s" target="_blank" class="mt-4 inline-flex items-center text-xs text-teal-400 font-semibold hover:text-teal-300">
+                        Watch Animation <i class="fa-solid fa-arrow-up-right-from-square ml-1.5 text-[10px]"></i>
+                    </a>
+                </div>
+            </div>
+
+            <!-- Video 4: Sea Turtle Conservation Achievements -->
+            <div class="glass-card rounded-2xl overflow-hidden flex flex-col justify-between">
+                <div class="relative group">
+                    <img src="https://placehold.co/600x340/0b2545/02c39a?text=MARN+Sea+Turtle+Conservation" class="w-full h-auto object-cover" alt="MARN Turtles">
+                    <a href="https://www.youtube.com/watch?v=jeQSwJZu8oc" target="_blank" class="absolute inset-0 bg-navy-900/60 opacity-0 group-hover:opacity-100 flex items-center justify-center transition duration-300">
+                        <i class="fa-solid fa-circle-play text-5xl text-teal-400 drop-shadow-lg"></i>
+                    </a>
+                </div>
+                <div class="p-5 flex-grow flex flex-col justify-between">
+                    <div>
+                        <h4 class="text-sm font-bold text-white mb-2" id="v4-title">MARN Sea Turtle Conservation</h4>
+                        <p class="text-xs text-gray-400 font-light line-clamp-3" id="v4-desc">The official achievements profile of Taiwan's Marine Animal Rescue Network (MARN).</p>
+                    </div>
+                    <a href="https://www.youtube.com/watch?v=jeQSwJZu8oc" target="_blank" class="mt-4 inline-flex items-center text-xs text-teal-400 font-semibold hover:text-teal-300">
+                        Watch Showcase <i class="fa-solid fa-arrow-up-right-from-square ml-1.5 text-[10px]"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CORE FEATURE: ✨ AI Innovation Lab (Gemini-Powered Sandbox) -->
+    <section id="ai-lab" class="max-w-7xl mx-auto w-full px-4 md:px-8 py-20 relative">
+        <div class="absolute inset-0 bg-teal-400/5 rounded-[40px] filter blur-3xl pointer-events-none -z-10"></div>
+        
+        <div class="text-center mb-16">
+            <span class="text-xs font-bold tracking-widest text-teal-400 uppercase" id="ai-lab-badge">High-Tech Diplomatic Delegation Support</span>
+            <h2 class="text-3xl md:text-4xl font-bold text-white mt-2 mb-4" id="ai-lab-title">✨ AI Marine Innovation Lab</h2>
+            <div class="w-24 h-1 bg-gradient-to-r from-teal-400 to-blue-500 mx-auto rounded-full"></div>
+            <p class="text-gray-400 max-w-2xl mx-auto mt-4 text-sm md:text-base font-light" id="ai-lab-subtitle">
+                Interact with our virtual delegate powered by Gemini 2.5 Flash to generate custom multilateral cooperation blueprints or ask deep policy questions instantly.
+            </p>
+        </div>
+
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-10">
+            <!-- Left Side: ✨ AI Project Co-Creation Blueprint Generator -->
+            <div class="glass-panel p-8 rounded-3xl border border-teal-400/20 flex flex-col justify-between">
+                <div>
+                    <div class="flex items-center space-x-3 mb-6">
+                        <div class="w-10 h-10 rounded-xl bg-teal-400/10 flex items-center justify-center text-teal-400">
+                            <i class="fa-solid fa-file-signature text-lg"></i>
+                        </div>
+                        <div>
+                            <h3 class="text-lg font-bold text-white" id="generator-title">✨ AI Project Co-Creation Generator</h3>
+                            <p class="text-xs text-gray-400" id="generator-subtitle">Tailored project proposals based on Taiwan's framework</p>
+                        </div>
+                    </div>
+
+                    <div class="space-y-4 mb-6">
+                        <div>
+                            <label class="block text-xs font-bold text-gray-400 uppercase tracking-wider mb-2" id="lbl-partner-region">Target Partner / Region</label>
+                            <select id="partner-region" class="w-full bg-navy-900 border border-white/10 rounded-xl px-4 py-3 text-white text-sm focus:outline-none focus:border-teal-400 transition">
+                                <option value="APEC Member Economies">APEC Member Economies</option>
+                                <option value="Pacific Island Countries">Pacific Island Countries</option>
+                                <option value="Southeast Asian Neighbors">Southeast Asian Neighbors (ASEAN)</option>
+                                <option value="European Maritime Observers">European Maritime Observers</option>
+                            </select>
+                        </div>
+
+                        <div>
+                            <label class="block text-xs font-bold text-gray-400 uppercase tracking-wider mb-2" id="lbl-ocean-challenge">Core Ocean Challenge</label>
+                            <select id="ocean-challenge" class="w-full bg-navy-900 border border-white/10 rounded-xl px-4 py-3 text-white text-sm focus:outline-none focus:border-teal-400 transition">
+                                <option value="Marine Plastic & Debris Circular Economy">Marine Plastic & Debris Circular Economy</option>
+                                <option value="Combatting IUU Fishing via AI & Satellites">Combatting IUU Fishing via AI & Satellites</option>
+                                <option value="Identifying OECMs & Restoring Blue Carbon Sink">Identifying OECMs & Restoring Blue Carbon Sink</option>
+                                <option value="Multilateral Youth Ocean Literacy Incubation">Multilateral Youth Ocean Literacy Incubation (Ocean Challenge)</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <!-- Output Panel -->
+                    <div class="bg-navy-900/80 rounded-2xl border border-white/5 p-5 min-h-[220px] max-h-[300px] overflow-y-auto mb-4 relative" id="blueprint-output-box">
+                        <div id="blueprint-placeholder" class="text-center py-12 text-gray-500 text-sm font-light">
+                            <i class="fa-solid fa-wand-magic-sparkles text-3xl text-teal-400/20 mb-3 block"></i>
+                            <span id="placeholder-text-blueprint">Select options and click below to draft a customized action blueprint instantly using Gemini.</span>
+                        </div>
+                        <div id="blueprint-spinner" class="hidden absolute inset-0 flex flex-col items-center justify-center bg-navy-900/90 rounded-2xl">
+                            <i class="fa-solid fa-spinner animate-spin text-teal-400 text-3xl mb-2"></i>
+                            <span class="text-xs text-gray-400" id="spinner-text-blueprint">Synthesizing OAC policy data...</span>
+                        </div>
+                        <div id="blueprint-content" class="text-xs md:text-sm text-gray-300 space-y-3 leading-relaxed whitespace-pre-line hidden">
+                            <!-- Dynamic Content Injected Here -->
+                        </div>
+                    </div>
+                </div>
+
+                <div class="flex flex-col sm:flex-row gap-3">
+                    <button onclick="generateBlueprint()" class="w-full bg-gradient-to-r from-teal-500 to-teal-400 text-navy-900 font-extrabold py-3.5 rounded-xl shadow-lg shadow-teal-400/10 transition hover:brightness-110 text-center text-sm" id="btn-generate-bp">
+                        Generate Blueprint ✨
+                    </button>
+                    <button onclick="copyBlueprint()" class="bg-navy-800 hover:bg-navy-700 text-white border border-white/10 font-medium px-5 py-3.5 rounded-xl text-sm transition flex items-center justify-center" id="btn-copy-bp">
+                        <i class="fa-regular fa-copy mr-2"></i> <span id="btn-copy-text">Copy</span>
+                    </button>
+                </div>
+            </div>
+
+            <!-- Right Side: ✨ NODASS AI Policy Advisor (Chat Terminal) -->
+            <div class="glass-panel p-8 rounded-3xl border border-teal-400/20 flex flex-col justify-between">
+                <div>
+                    <div class="flex items-center justify-between mb-6">
+                        <div class="flex items-center space-x-3">
+                            <div class="w-10 h-10 rounded-xl bg-teal-400/10 flex items-center justify-center text-teal-400">
+                                <i class="fa-solid fa-circle-question text-lg"></i>
+                            </div>
+                            <div>
+                                <h3 class="text-lg font-bold text-white" id="advisor-title">✨ NODASS AI Policy Advisor</h3>
+                                <p class="text-xs text-gray-400" id="advisor-subtitle">Bilingual Intelligent Delegate</p>
+                            </div>
+                        </div>
+                        <!-- Status Dot -->
+                        <span class="inline-flex items-center px-2.5 py-1 rounded-full text-[10px] font-medium bg-emerald-400/10 text-emerald-400 border border-emerald-400/20">
+                            <span class="w-1.5 h-1.5 rounded-full bg-emerald-400 mr-1.5 animate-pulse"></span> Online
+                        </span>
+                    </div>
+
+                    <!-- Chat Log Display -->
+                    <div class="bg-navy-900/80 rounded-2xl border border-white/5 p-4 h-[260px] overflow-y-auto mb-4 space-y-4 text-xs md:text-sm" id="chat-box">
+                        <!-- Bot Greeting -->
+                        <div class="flex items-start space-x-2.5">
+                            <div class="w-7 h-7 rounded-lg bg-teal-400 flex items-center justify-center text-navy-900 text-xs font-bold shrink-0">
+                                <i class="fa-solid fa-robot"></i>
+                            </div>
+                            <div class="bg-white/5 border border-white/10 p-3 rounded-2xl rounded-tl-none max-w-[85%] text-gray-300 leading-relaxed" id="bot-greeting">
+                                Hello! I am the OAC Virtual Delegate. Ask me about Taiwan's 30x30 OECMs, NODASS platform, microplastic marine debris models, or Ocean Challenge projects. How can I assist you today?
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Suggested Short Queries to save typing in busy booths -->
+                    <div class="mb-4 flex flex-wrap gap-2">
+                        <button onclick="sendQuickQuery('What is Taiwan\'s marine OECM strategy?')" class="text-[11px] bg-white/5 hover:bg-teal-400/10 hover:text-teal-400 border border-white/5 rounded-full px-3 py-1.5 transition text-gray-400 text-left" id="sugg-q1">
+                            OECM Strategy?
+                        </button>
+                        <button onclick="sendQuickQuery('How does NODASS share marine science data?')" class="text-[11px] bg-white/5 hover:bg-teal-400/10 hover:text-teal-400 border border-white/5 rounded-full px-3 py-1.5 transition text-gray-400 text-left" id="sugg-q2">
+                            NODASS Open Data?
+                        </button>
+                        <button onclick="sendQuickQuery('Explain the marine debris circular loop')" class="text-[11px] bg-white/5 hover:bg-teal-400/10 hover:text-teal-400 border border-white/5 rounded-full px-3 py-1.5 transition text-gray-400 text-left" id="sugg-q3">
+                            Debris Upcycling?
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Chat Input Row -->
+                <div class="flex items-center space-x-2.5">
+                    <input type="text" id="chat-input" onkeydown="handleChatKeydown(event)" class="w-full bg-navy-900 border border-white/10 rounded-xl px-4 py-3.5 text-white text-sm focus:outline-none focus:border-teal-400 transition placeholder-gray-500" placeholder="Type a marine policy question...">
+                    <button onclick="sendChatMessage()" class="bg-gradient-to-r from-teal-500 to-teal-400 text-navy-900 font-bold p-3.5 rounded-xl transition hover:brightness-110 shrink-0">
+                        <i class="fa-solid fa-paper-plane"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- NODASS Interactive Simulated Dashboard -->
+    <section id="nodass" class="bg-navy-800/40 py-20 px-4 md:px-8 border-y border-white/5">
+        <div class="max-w-7xl mx-auto w-full">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+                <div class="lg:col-span-5">
+                    <span class="text-xs font-bold tracking-widest text-teal-400 uppercase" id="dash-badge">Smart Sea Governance</span>
+                    <h2 class="text-3xl md:text-4xl font-extrabold text-white mt-2 mb-6" id="dash-title">NODASS Real-Time Integration</h2>
+                    <p class="text-gray-300 leading-relaxed mb-8" id="dash-desc">
+                        Experience the live portal used by researchers and coast guards. By consolidating satellite sensing, sub-surface nodes, and automated observation bouys, NODASS establishes a comprehensive digital view of the surrounding marine dynamics.
+                    </p>
+                    <div class="space-y-4">
+                        <div class="flex items-center space-x-3.5">
+                            <div class="w-5 h-5 rounded-full bg-teal-400/20 flex items-center justify-center text-teal-400 text-xs">
+                                <i class="fa-solid fa-check"></i>
+                            </div>
+                            <span class="text-gray-300 text-sm font-medium" id="dash-feat1">Fully API-driven open database model</span>
+                        </div>
+                        <div class="flex items-center space-x-3.5">
+                            <div class="w-5 h-5 rounded-full bg-teal-400/20 flex items-center justify-center text-teal-400 text-xs">
+                                <i class="fa-solid fa-check"></i>
+                            </div>
+                            <span class="text-gray-300 text-sm font-medium" id="dash-feat2">Real-time sea surface temperature tracking</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Live Simulated Terminal Panel -->
+                <div class="lg:col-span-7 bg-navy-900 border border-white/10 rounded-2xl p-6 shadow-2xl relative overflow-hidden">
+                    <div class="flex justify-between items-center border-b border-white/10 pb-4 mb-4">
+                        <div class="flex items-center space-x-2">
+                            <span class="w-3 h-3 rounded-full bg-red-500"></span>
+                            <span class="w-3 h-3 rounded-full bg-yellow-500"></span>
+                            <span class="w-3 h-3 rounded-full bg-green-500"></span>
+                            <span class="text-xs font-mono text-gray-500 ml-2">nodass-live-v3.2.sh</span>
+                        </div>
+                        <span class="px-2.5 py-0.5 rounded-full text-[10px] bg-red-400/10 text-red-400 font-bold tracking-wider animate-pulse uppercase">Live Node</span>
+                    </div>
+                    
+                    <div class="grid grid-cols-2 md:grid-cols-4 gap-4 mb-6">
+                        <div class="bg-navy-800 p-4 rounded-xl border border-white/5">
+                            <div class="text-xs text-gray-400 mb-1" id="dash-m1">Sea Temp</div>
+                            <div class="text-xl font-bold text-teal-400 font-mono" id="temp-val">24.8°C</div>
+                            <div class="text-[10px] text-emerald-400 mt-1"><i class="fa-solid fa-angle-up"></i> Normal</div>
+                        </div>
+                        <div class="bg-navy-800 p-4 rounded-xl border border-white/5">
+                            <div class="text-xs text-gray-400 mb-1" id="dash-m2">Wave Height</div>
+                            <div class="text-xl font-bold text-teal-400 font-mono" id="wave-val">1.45m</div>
+                            <div class="text-[10px] text-emerald-400 mt-1"><i class="fa-solid fa-circle"></i> Steady</div>
+                        </div>
+                        <div class="bg-navy-800 p-4 rounded-xl border border-white/5">
+                            <div class="text-xs text-gray-400 mb-1" id="dash-m3">SST Anomaly</div>
+                            <div class="text-xl font-bold text-rose-400 font-mono">+0.32°C</div>
+                            <div class="text-[10px] text-rose-400 mt-1"><i class="fa-solid fa-triangle-exclamation"></i> Monitoring</div>
+                        </div>
+                        <div class="bg-navy-800 p-4 rounded-xl border border-white/5">
+                            <div class="text-xs text-gray-400 mb-1" id="dash-m4">Data Sync Rate</div>
+                            <div class="text-xl font-bold text-teal-400 font-mono">99.98%</div>
+                            <div class="text-[10px] text-emerald-400 mt-1"><i class="fa-solid fa-check"></i> Secured</div>
+                        </div>
+                    </div>
+
+                    <!-- Beautiful simulated graph -->
+                    <div class="h-40 bg-navy-800/50 rounded-xl relative overflow-hidden flex items-end p-4 border border-white/5">
+                        <div class="absolute inset-0 grid grid-cols-6 grid-rows-4 pointer-events-none opacity-20">
+                            <div class="border-b border-r border-white/20"></div>
+                            <div class="border-b border-r border-white/20"></div>
+                            <div class="border-b border-r border-white/20"></div>
+                            <div class="border-b border-r border-white/20"></div>
+                            <div class="border-b border-r border-white/20"></div>
+                            <div class="border-b border-white/20"></div>
+                        </div>
+                        <!-- Waves styling mock graph -->
+                        <div class="w-full flex justify-between items-end h-full z-10 pt-8">
+                            <div class="w-8 bg-teal-400/30 h-1/3 rounded-t-sm transition-all duration-1000" id="bar1"></div>
+                            <div class="w-8 bg-teal-400/40 h-2/5 rounded-t-sm transition-all duration-1000" id="bar2"></div>
+                            <div class="w-8 bg-teal-400/50 h-3/5 rounded-t-sm transition-all duration-1000" id="bar3"></div>
+                            <div class="w-8 bg-teal-400/60 h-2/3 rounded-t-sm transition-all duration-1000" id="bar4"></div>
+                            <div class="w-8 bg-teal-400/70 h-3/4 rounded-t-sm transition-all duration-1000" id="bar5"></div>
+                            <div class="w-8 bg-teal-400/80 h-4/5 rounded-t-sm transition-all duration-1000" id="bar6"></div>
+                            <div class="w-8 bg-teal-400 h-[90%] rounded-t-sm transition-all duration-1000" id="bar7"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Key Official Publications / Resource Hub -->
+    <section id="publications" class="max-w-7xl mx-auto w-full px-4 md:px-8 py-20">
+        <div class="text-center mb-16">
+            <h2 class="text-3xl font-bold text-white mb-4" id="section-title-pub">Publications & Resource Center</h2>
+            <div class="w-16 h-1 bg-teal-400 mx-auto rounded-full"></div>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+            <!-- Publication 1: National Ocean Policy White Paper -->
+            <div class="bg-navy-800 border border-white/10 p-6 rounded-2xl flex flex-col justify-between">
+                <div>
+                    <div class="aspect-[4/5] bg-gradient-to-br from-teal-500/20 to-navy-900 rounded-xl mb-6 flex flex-col justify-between p-6 border border-white/5 relative overflow-hidden group">
+                        <div class="absolute inset-0 bg-teal-400/5 opacity-0 group-hover:opacity-100 transition-opacity"></div>
+                        <span class="text-[10px] font-bold tracking-widest text-teal-400 uppercase">Policy Core</span>
+                        <div class="space-y-2">
+                            <i class="fa-solid fa-compass text-3xl text-teal-400"></i>
+                            <h4 class="text-lg font-bold text-white leading-tight" id="pub1-booktitle">National Ocean Policy White Paper</h4>
+                        </div>
+                        <div class="text-xs text-gray-500">Ocean Affairs Council</div>
+                    </div>
+                    <h3 class="text-lg font-bold text-white mb-2" id="pub1-title">National Ocean Policy White Paper</h3>
+                    <p class="text-gray-400 text-sm leading-relaxed mb-6" id="pub1-desc">
+                        The highest executive roadmap steering multi-agency oceans integration, blue prosperity, and sustainable marine safety.
+                    </p>
+                </div>
+                <button onclick="simulateDownload('National Ocean Policy White Paper')" class="w-full bg-white/5 hover:bg-white/10 text-white font-medium py-3 rounded-xl transition flex items-center justify-center space-x-2 border border-white/10 text-sm">
+                    <i class="fa-solid fa-file-pdf"></i> <span id="pub-dl-btn-1">Download PDF Brochure</span>
+                </button>
+            </div>
+
+            <!-- Publication 2: OAC Quarterly Journal -->
+            <div class="bg-navy-800 border border-white/10 p-6 rounded-2xl flex flex-col justify-between">
+                <div>
+                    <div class="aspect-[4/5] bg-gradient-to-br from-blue-500/20 to-navy-900 rounded-xl mb-6 flex flex-col justify-between p-6 border border-white/5 relative overflow-hidden group">
+                        <div class="absolute inset-0 bg-blue-400/5 opacity-0 group-hover:opacity-100 transition-opacity"></div>
+                        <span class="text-[10px] font-bold tracking-widest text-blue-400 uppercase">Academic & News</span>
+                        <div class="space-y-2">
+                            <i class="fa-solid fa-book-open text-3xl text-blue-400"></i>
+                            <h4 class="text-lg font-bold text-white leading-tight" id="pub2-booktitle">OAC Quarterly Journal</h4>
+                        </div>
+                        <div class="text-xs text-gray-500">Ocean Affairs Council</div>
+                    </div>
+                    <h3 class="text-lg font-bold text-white mb-2" id="pub2-title">OAC Quarterly Journal</h3>
+                    <p class="text-gray-400 text-sm leading-relaxed mb-6" id="pub2-desc">
+                        Brings together leading academic essays, ongoing international projects, and major policy evaluations in high-level English.
+                    </p>
+                </div>
+                <button onclick="simulateDownload('OAC Quarterly Journal')" class="w-full bg-white/5 hover:bg-white/10 text-white font-medium py-3 rounded-xl transition flex items-center justify-center space-x-2 border border-white/10 text-sm">
+                    <i class="fa-solid fa-file-pdf"></i> <span id="pub-dl-btn-2">Download PDF Brochure</span>
+                </button>
+            </div>
+
+            <!-- Publication 3: Indo-Pacific Platform Briefing -->
+            <div class="bg-navy-800 border border-white/10 p-6 rounded-2xl flex flex-col justify-between">
+                <div>
+                    <div class="aspect-[4/5] bg-gradient-to-br from-purple-500/20 to-navy-900 rounded-xl mb-6 flex flex-col justify-between p-6 border border-white/5 relative overflow-hidden group">
+                        <div class="absolute inset-0 bg-purple-400/5 opacity-0 group-hover:opacity-100 transition-opacity"></div>
+                        <span class="text-[10px] font-bold tracking-widest text-purple-400 uppercase">Strategic Action</span>
+                        <div class="space-y-2">
+                            <i class="fa-solid fa-circle-nodes text-3xl text-purple-400"></i>
+                            <h4 class="text-lg font-bold text-white leading-tight" id="pub3-booktitle">Indo-Pacific Marine Debris Briefing</h4>
+                        </div>
+                        <div class="text-xs text-gray-500">Ocean Affairs Council</div>
+                    </div>
+                    <h3 class="text-lg font-bold text-white mb-2" id="pub3-title">Indo-Pacific Marine Debris Initiative</h3>
+                    <p class="text-gray-400 text-sm leading-relaxed mb-6" id="pub3-desc">
+                        Strategic action maps detailing cross-nation marine debris solutions, cleanup operations, and advanced circular materials.
+                    </p>
+                </div>
+                <button onclick="simulateDownload('Indo-Pacific Marine Debris Initiative')" class="w-full bg-white/5 hover:bg-white/10 text-white font-medium py-3 rounded-xl transition flex items-center justify-center space-x-2 border border-white/10 text-sm">
+                    <i class="fa-solid fa-file-pdf"></i> <span id="pub-dl-btn-3">Download PDF Brochure</span>
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Digital Card Exchange & Support -->
+    <section id="connect" class="bg-navy-800/30 py-20 px-4 md:px-8 border-t border-white/5 relative overflow-hidden">
+        <div class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[500px] h-[500px] bg-teal-400/5 rounded-full blur-[120px] pointer-events-none"></div>
+
+        <div class="max-w-4xl mx-auto relative z-10">
+            <div class="text-center mb-12">
+                <span class="text-xs font-bold tracking-widest text-teal-400 uppercase" id="conn-badge">Booth Self-Service Desk</span>
+                <h2 class="text-3xl md:text-4xl font-extrabold text-white mt-2 mb-4" id="conn-title">Request Research Materials & Collaborations</h2>
+                <p class="text-gray-300 max-w-xl mx-auto text-sm md:text-base font-light" id="conn-desc">
+                    Is our booth busy or are we temporarily away representing our country at panel sessions? Please leave your professional details below to request advanced briefings, quarterly journal physical copies, or project collaborations.
+                </p>
+            </div>
+
+            <!-- Sleek Digital Terminal Card -->
+            <div class="glass-panel p-8 rounded-3xl shadow-2xl border border-white/10 max-w-xl mx-auto">
+                <form id="contact-form" onsubmit="handleFormSubmit(event)" class="space-y-6">
+                    <div>
+                        <label class="block text-xs font-bold text-gray-400 uppercase tracking-widest mb-2" id="form-label-name">Full Name / Title</label>
+                        <input type="text" required class="w-full bg-navy-900 border border-white/10 rounded-xl px-4 py-3.5 text-white placeholder-gray-500 focus:outline-none focus:border-teal-400 transition" placeholder="e.g., Prof. Dr. Sarah Jenkins / Chief Marine Scientist">
+                    </div>
+                    <div>
+                        <label class="block text-xs font-bold text-gray-400 uppercase tracking-widest mb-2" id="form-label-org">Organization / Institution</label>
+                        <input type="text" required class="w-full bg-navy-900 border border-white/10 rounded-xl px-4 py-3.5 text-white placeholder-gray-500 focus:outline-none focus:border-teal-400 transition" placeholder="e.g., University of Marine Science / APEC Delegation">
+                    </div>
+                    <div>
+                        <label class="block text-xs font-bold text-gray-400 uppercase tracking-widest mb-2" id="form-label-email">Corporate / Educational Email</label>
+                        <input type="email" required class="w-full bg-navy-900 border border-white/10 rounded-xl px-4 py-3.5 text-white placeholder-gray-500 focus:outline-none focus:border-teal-400 transition" placeholder="e.g., s.jenkins@institution.org">
+                    </div>
+                    <div>
+                        <label class="block text-xs font-bold text-gray-400 uppercase tracking-widest mb-2" id="form-label-msg">Interest Areas / Collaboration Proposals</label>
+                        <textarea rows="3" class="w-full bg-navy-900 border border-white/10 rounded-xl px-4 py-3.5 text-white placeholder-gray-500 focus:outline-none focus:border-teal-400 transition" placeholder="Tell us what you'd like to collaborate on..."></textarea>
+                    </div>
+                    <button type="submit" class="w-full bg-gradient-to-r from-teal-500 to-teal-400 text-navy-900 font-extrabold py-4 rounded-xl shadow-lg transition-all hover:brightness-110 flex items-center justify-center space-x-2">
+                        <i class="fa-solid fa-paper-plane"></i> <span id="form-btn-text">Submit Digital Business Card</span>
+                    </button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Unified Elegant Footer (With QR Code Booth Sharing feature) -->
+    <footer class="bg-[#040e1d] border-t border-white/10 pt-16 pb-8 px-4 md:px-8">
+        <div class="max-w-7xl mx-auto">
+            <div class="grid grid-cols-1 md:grid-cols-12 gap-12 mb-16 items-center">
+                <div class="md:col-span-8 space-y-6">
+                    <div class="flex items-center space-x-3">
+                        <div class="w-8 h-8 bg-teal-400 rounded-full flex items-center justify-center text-navy-900 font-bold text-sm">
+                            <i class="fa-solid fa-anchor"></i>
+                        </div>
+                        <span class="text-base tracking-widest font-extrabold text-white">OCEAN AFFAIRS COUNCIL</span>
+                    </div>
+                    <p class="text-sm text-gray-400 max-w-lg leading-relaxed" id="footer-motto">
+                        "Securing the Seas, Sustaining the Oceans, and Connecting with the World." Supporting high-level international science cooperation and governance policies.
+                    </p>
+                    <div class="text-xs text-gray-500 space-y-1">
+                        <div>Section Chief Office: Chun-Hao Jung (榮駿豪)</div>
+                        <div>Contact Secretariat: international@oac.gov.tw</div>
+                        <div>Official Headquarters: Kaohsiung City, Taiwan (R.O.C)</div>
+                    </div>
+                </div>
+                
+                <!-- Instant QR Generator Box -->
+                <div class="md:col-span-4 bg-navy-900/50 p-6 rounded-2xl border border-white/5 flex flex-col items-center text-center">
+                    <div class="bg-white p-2.5 rounded-xl mb-4">
+                        <img src="https://api.qrserver.com/v1/create-qr-code/?size=150x150&data=https://oac.gov.tw" alt="Dynamic Showcase QR" class="w-32 h-32" />
+                    </div>
+                    <span class="text-xs font-bold text-white uppercase tracking-wider mb-1" id="qr-box-title">Share This Virtual Booth</span>
+                    <p class="text-[10px] text-gray-500 leading-snug max-w-xs" id="qr-box-desc">
+                        Have other colleagues visiting later? Let them scan this code to keep our full digital documents on their phones instantly.
+                    </p>
+                </div>
+            </div>
+
+            <div class="border-t border-white/5 pt-8 text-center flex flex-col md:flex-row justify-between items-center text-xs text-gray-500 gap-4">
+                <div>© 2026 Ocean Affairs Council, Taiwan. All Rights Reserved.</div>
+                <div class="flex space-x-6">
+                    <a href="https://oac.gov.tw" target="_blank" class="hover:text-teal-400 transition">OAC HQ</a>
+                    <a href="https://oca.gov.tw" target="_blank" class="hover:text-teal-400 transition">OCA</a>
+                    <a href="https://namr.gov.tw" target="_blank" class="hover:text-teal-400 transition">NAMR</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Interactive Interactive Information Modal (Dynamic Content Pop-up) -->
+    <div id="infoModal" class="fixed inset-0 z-50 flex items-center justify-center p-4 bg-navy-900/80 backdrop-blur-md hidden">
+        <div class="bg-navy-800 border border-white/15 w-full max-w-lg rounded-3xl p-6 md:p-8 relative shadow-2xl">
+            <button onclick="closeModal()" class="absolute top-4 right-4 text-gray-400 hover:text-white transition text-lg w-8 h-8 rounded-full bg-navy-900 flex items-center justify-center border border-white/5">
+                <i class="fa-solid fa-xmark"></i>
+            </button>
+            <div id="modal-content-area" class="space-y-6">
+                <!-- Content gets injected here -->
+            </div>
+        </div>
+    </div>
+
+    <!-- Feedback Notification Popups -->
+    <div id="toast" class="fixed bottom-6 right-6 z-50 glass-panel border-teal-400/40 text-teal-400 px-6 py-4 rounded-xl shadow-2xl flex items-center space-x-3 transition-all transform translate-y-24 opacity-0">
+        <i class="fa-solid fa-circle-check text-lg"></i>
+        <span class="text-sm font-semibold" id="toast-text">Data simulated successfully!</span>
+    </div>
+
+    <!-- Scripting Engine -->
+    <script>
+        // Gemini API Configuration
+        const apiKey = ""; // Runtime automatically provisions key
+
+        // Exponential backoff runner for API robustness in international venues
+        async function fetchGeminiWithRetry(url, payload, retries = 5, delay = 1000) {
+            try {
+                const response = await fetch(url, {
+                    method: 'POST',
+                    headers: {
+                        'Content-Type': 'application/json'
+                    },
+                    body: JSON.stringify(payload)
+                });
+                
+                if (!response.ok) {
+                    throw new Error(`Gemini API Error: ${response.status} ${response.statusText}`);
+                }
+                
+                return await response.json();
+            } catch (error) {
+                if (retries > 0) {
+                    await new Promise(resolve => setTimeout(resolve, delay));
+                    return fetchGeminiWithRetry(url, payload, retries - 1, delay * 2);
+                }
+                throw error;
+            }
+        }
+
+        // Shared System Instructions for professional diplomacy
+        const systemPrompt = `You are the official Taiwan Ocean Affairs Council (OAC) AI Ambassador at an international ocean summit. Speak in a highly professional, diplomatic, and scientific tone. 
+Taiwan has expert knowledge on marine policies:
+1. National Ocean Policy White Paper (top roadmaps for multi-agency integration and blue economy).
+2. OAC Quarterly Journal (leading research and international activities).
+3. 30x30 Conservation Goals & OECMs (Other Effective Area-Based Conservation Measures) identifying port zones & offshore wind farms for biodiverse co-existence.
+4. Marine Animal Rescue Network (MARN) to rescue migrating sea turtles and marine wildlife, a critical pillar of our OECM ecosystem.
+5. NODASS (National Ocean Data Acquisition and Sharing System), integrating over 18.8 billion data points, fully API-accessible, facilitating open marine science.
+6. Ocean Challenge: an international youth innovation sandbox incubator aligned with UN Decade of Ocean Science.
+7. Indo-Pacific Marine Debris Initiative: regional cleanup networks and 372,367 metric tons of marine debris cleared, 100% recycling of sea-waste into certified circular fabrics.
+
+Always represent Taiwan (ROC) Ocean Affairs Council with absolute prestige, promoting multilateral scientific cooperation and welcoming collaborative research projects.`;
+
+        // Language Database
+        let currentLang = 'en'; // Default is English for International Conferences
+
+        const langData = {
+            en: {
+                subtitle: "Ocean Affairs Council",
+                nav_init: "Initiatives",
+                nav_media: "🎬 Media Hub",
+                nav_ai: "✨ AI Innovation Lab",
+                nav_data: "NODASS Live",
+                nav_pub: "Documents",
+                lang_btn: "繁中",
+                badge: "Global Cooperation Showcase",
+                title: "Navigating the <span class='text-transparent bg-clip-text bg-gradient-to-r from-teal-400 to-blue-400'>Blue Future</span>",
+                hero_sub: "Taiwan's comprehensive marine actions across biodiversity governance, climate action, high-tech domain awareness, and global education.",
+                hero_cta_ai: "✨ Try AI Innovation Lab",
+                hero_cta1: "Explore Initiatives",
+                
+                // Metrics
+                m1: "Marine Protected Areas",
+                m2_val: "18,804,622,692",
+                m2: "NODASS Data Points",
+                m3_val: "372,367 t",
+                m3: "Marine Debris Cleared",
+                m4_val: "MARN",
+                m4: "Marine Animal Rescue",
+                sec_title_init: "Strategic Ocean Pillars",
+                
+                // Media Center English translations
+                media_b: "Official English Animations & Guides",
+                media_t: "OCA International Media Hub",
+                media_s: "Explore Taiwan's ocean conservation actions through award-winning animation series, recycling tutorials, and wildlife protection briefings.",
+                v1_t: "Star Giant by the Sea",
+                v1_d: "Crown-of-thorns starfish removal efforts and reef monitoring systems protecting biodiverse corals.",
+                v2_t: "Fishing Net Recycling Tutorial",
+                v2_d: "A step-by-step practical demonstration on turning discarded marine ghost nets into industrial gold.",
+                v3_t: "It's Really Different Here",
+                v3_d: "Educational animation highlighting Little Tern migratory nesting protections on Taiwan's beaches.",
+                v4_t: "MARN Sea Turtle Conservation",
+                v4_d: "The official achievements profile of Taiwan's Marine Animal Rescue Network (MARN).",
+                
+                // AI Lab Translations
+                ai_lab_b: "High-Tech Diplomatic Delegation Support",
+                ai_lab_t: "✨ AI Marine Innovation Lab",
+                ai_lab_s: "Interact with our virtual delegate powered by Gemini 2.5 Flash to generate custom multilateral cooperation blueprints or ask deep policy questions instantly.",
+                
+                gen_t: "✨ AI Project Co-Creation Generator",
+                gen_s: "Tailored project proposals based on Taiwan's framework",
+                lbl_partner: "Target Partner / Region",
+                lbl_challenge: "Core Ocean Challenge",
+                placeholder_bp: "Select options and click below to draft a customized action blueprint instantly using Gemini.",
+                spinner_bp: "Synthesizing OAC policy data...",
+                btn_gen_bp: "Generate Blueprint ✨",
+                btn_copy: "Copy Blueprint",
+                btn_copied: "Copied!",
+                
+                adv_t: "✨ NODASS AI Policy Advisor",
+                adv_s: "Bilingual Intelligent Delegate",
+                bot_greet: "Hello! I am the OAC Virtual Delegate. Ask me about Taiwan's 30x30 OECMs, NODASS platform, microplastic marine debris models, or Ocean Challenge projects. How can I assist you today?",
+                chat_placeholder: "Type a marine policy question...",
+                
+                // Suggested Queries
+                sugg1: "OECM Strategy?",
+                sugg2: "NODASS Open Data?",
+                sugg3: "Debris Upcycling?",
+                
+                // Cards
+                c1_t: "Marine Biodiversity, OECM & MARN",
+                c1_d: "Deploying local OECMs and the Marine Animal Rescue Network (MARN) to rescue migrating sea turtles and marine wildlife, achieving robust ecological nets matching 30x30 targets.",
+                c1_s: "OECM & MARN Rescue",
+                
+                c2_t: "Sustainable Fisheries & Economic Resilience",
+                c2_d: "Implementing bycatch mitigation strategies (saving birds & turtles) and ecological compensation. Upcycling 372,367+ tons of debris into standard materials under the circular economy program.",
+                c2_s: "Indo-Pacific Debris Action",
+                
+                c3_t: "Ocean Literacy & Culture",
+                c3_d: "Supporting traditional maritime knowledge retention, friendly eco-tourism guidelines (whale watching), and youth incubation sandboxes aligned with UN Decade of Ocean Science.",
+                c3_s: "Ocean Challenge & Youth",
+                
+                c4_t: "Smart Maritime Domain Awareness (MDA)",
+                c4_d: "Leveraging eDNA sampling, satellite telemetry, and AI systems via the NODASS digital twin. Overcoming emergency marine oil spills, handling 20+ grounding incidents in 2024.",
+                c4_s: "AI & NODASS Digital Twin",
+                
+                read_more: "Interactive Details",
+                
+                // Dashboard
+                d_b: "Smart Sea Governance",
+                d_t: "NODASS Real-Time Integration",
+                d_d: "Experience the live portal used by researchers and coast guards. By consolidating satellite sensing, sub-surface nodes, and automated observation bouys, NODASS establishes a comprehensive digital view of the surrounding marine dynamics.",
+                d_f1: "Fully API-driven open database model",
+                d_f2: "Real-time sea surface temperature tracking",
+                d_m1: "Sea Temp",
+                d_m2: "Wave Height",
+                d_m3: "SST Anomaly",
+                d_m4: "Data Sync Rate",
+                
+                // Pubs
+                sec_title_pub: "Publications & Resource Center",
+                pub1_bt: "National Ocean Policy White Paper",
+                pub1_t: "National Ocean Policy White Paper",
+                pub1_d: "The highest executive roadmap steering multi-agency oceans integration, blue prosperity, and sustainable marine safety.",
+                
+                pub2_bt: "OAC Quarterly Journal",
+                pub2_t: "OAC Quarterly Journal",
+                pub2_d: "Brings together leading academic essays, ongoing international projects, and major policy evaluations in high-level English.",
+                
+                pub3_bt: "Indo-Pacific Marine Debris Briefing",
+                pub3_t: "Indo-Pacific Marine Debris Initiative",
+                pub3_d: "Strategic action maps detailing cross-nation marine debris solutions, cleanup operations, and advanced circular materials.",
+                
+                pub_btn: "Download PDF Brochure",
+                
+                // Form / Connect
+                conn_b: "Booth Self-Service Desk",
+                conn_t: "Request Research Materials & Collaborations",
+                conn_d: "Is our booth busy or are we temporarily away representing our country at panel sessions? Please leave your professional details below to request advanced briefings, quarterly journal physical copies, or project collaborations.",
+                f_name: "Full Name / Title",
+                f_org: "Organization / Institution",
+                f_email: "Corporate / Educational Email",
+                f_msg: "Interest Areas / Collaboration Proposals",
+                f_btn: "Submit Digital Business Card",
+                
+                // Footer
+                motto: "\"Securing the Seas, Sustaining the Oceans, and Connecting with the World.\" Supporting high-level international science cooperation and governance policies.",
+                share_t: "Share This Virtual Booth",
+                share_d: "Have other colleagues visiting later? Let them scan this code to keep our full digital documents on their phones instantly."
+            },
+            tc: {
+                subtitle: "海洋委員會",
+                nav_init: "施政成果",
+                nav_media: "🎬 影音中心",
+                nav_ai: "✨ AI 創新科技實驗室",
+                nav_data: "NODASS 數據",
+                nav_pub: "出版品與資料",
+                lang_btn: "English",
+                badge: "國際成果合作展廳",
+                title: "航向藍色未來：<span class='text-transparent bg-clip-text bg-gradient-to-r from-teal-400 to-blue-400'>台灣海洋治理實踐</span>",
+                hero_sub: "台灣在海洋生物多樣性、氣候行動、高科技海域執法及全球海洋教育上的全方位施政成果與跨國實績。",
+                hero_cta_ai: "✨ 進入 AI 科技創新實驗室",
+                hero_cta1: "探索施政成果",
+                
+                // Metrics
+                m1: "海洋保護區 (71處)",
+                m2_val: "18,804,622,692",
+                m2: "NODASS 資料筆數",
+                m3_val: "372,367 公噸",
+                m3: "海岸廢棄物清除量",
+                m4_val: "MARN",
+                m4: "海生動物救援網",
+                sec_title_init: "海洋施政四大核心支柱",
+                
+                // Media Center translations
+                media_b: "官方英文宣導與動畫影音",
+                media_t: "OCA 國際多媒體影音中心",
+                media_s: "透過獲獎動畫、海廢回收實作指南、以及台灣海洋野生動物救援計畫，探索台灣的海洋保育具體行動。",
+                v1_t: "海邊的星星巨人 (英文版)",
+                v1_d: "介紹清除棘冠海星、珊瑚礁觀測以及保護海洋多樣性生態之教育動畫。",
+                v2_t: "漁網回收教學指南 (英文版)",
+                v2_d: "如何將收回的海廢漁網與塑膠，100% 循環轉化為國際標準工業原料之實作教學。",
+                v3_t: "這裡，真的不一樣了 (英文版)",
+                v3_d: "介紹台灣海岸線積極復育及保護瀕危小燕鷗築巢棲地之溫馨動畫。",
+                v4_t: "MARN 海龜保育成果 (英文版)",
+                v4_d: "海洋野生動物救援組織 (MARN) 救治海龜與海豚成果簡報。",
+
+                // AI Lab Translations
+                ai_lab_b: "高規格外交代表團幕僚支援",
+                ai_lab_t: "✨ AI 國際海洋創新與政策實驗室",
+                ai_lab_s: "直接與海委會虛擬外交特使（由 Gemini 2.5 Flash 驅動）對話，即時撰寫客製化的跨國海洋合作藍圖，或針對政策與大數據細節進行智慧答詢。",
+                
+                gen_t: "✨ AI 國際合作提案藍圖生成器",
+                gen_s: "依據台灣施政架構，為各國代表客製化專案倡議書",
+                lbl_partner: "擬合作之外部對象 / 區域",
+                lbl_challenge: "核心海洋永續挑戰",
+                placeholder_bp: "選擇合作對象與挑戰後，點擊下方按鈕，AI 將即時運用海委會施政框架撰寫一份正式的雙邊合作專案倡議書。",
+                spinner_bp: "正在整合海委會、海保署與國海院最新施政大數據...",
+                btn_gen_bp: "生成合作藍圖 ✨",
+                btn_copy: "複製提案藍圖",
+                btn_copied: "複製成功！",
+                
+                adv_t: "✨ NODASS AI 政策智慧諮詢終端",
+                adv_s: "雙語智能外交特使",
+                bot_greet: "您好！我是海洋委員會線上智慧特使。您可以向我詢問台灣的 OECM 指認進展、NODASS 開放數據共享 API、印太海廢循環經濟合作、或 Ocean Challenge 的報名與孵化機制。請問今天能如何協助您？",
+                chat_placeholder: "請輸入您的海洋政策或合作洽詢...",
+                
+                // Suggested Queries
+                sugg1: "OECM 國家戰略？",
+                sugg2: "NODASS 開放數據？",
+                sugg3: "海廢循環技術？",
+                
+                // Cards
+                c1_t: "海洋生物多樣性、OECM 與 MARN 救援",
+                c1_d: "部署 OECM 認定辦法，並結合海洋動物救援網 (MARN) 網絡，開展海龜、鯨豚科學救治與在地漁業協同保育，實踐 30x30 願景。",
+                c1_s: "OECM 與 MARN 救援項目",
+                
+                c2_t: "永續漁業與藍色經濟韌性",
+                c2_d: "推動混獲忌避措施（保護海鳥及海龜）與生態補償機制。積極推動印太海廢治理中長程計畫，已循環再生 372,367+ 公噸海岸廢棄物。",
+                c2_s: "印太海廢中長程行動計畫",
+                
+                c3_t: "海洋通識與下一代賦權",
+                c3_d: "支持傳統用海知識典藏、友善賞鯨生態互動指引、以及 Ocean Challenge「海洋創新挑戰賽」全球青年創客沙盒。",
+                c3_s: "Ocean Challenge 國際挑戰賽",
+                
+                c4_t: "智慧海域安全資訊與科技應用 (MDA)",
+                c4_d: "導入 eDNA 科學調查、衛星追蹤監測、AI 遙測。109年核定《重大海洋污染緊急應變計畫》，於 2024 年迅速處理 20 起以上船隻擱淺海洋油污應變。",
+                c4_s: "AI 技術與 NODASS 數據庫整合",
+                
+                read_more: "詳細成果導覽",
+                
+                // Dashboard
+                d_b: "智慧海洋安全共治",
+                d_t: "NODASS 跨平台即時數據整合系統",
+                d_d: "體驗研究員與海巡執法單位日常所使用的即時戰情平台。整合了多維衛星觀測、海洋物理浮標和水下探測節點，為周邊海域建立 3D 即時觀測網。",
+                d_f1: "完全以 API 驅動的開放型資料模型",
+                d_f2: "即時海表溫度與海流模擬追蹤技術",
+                d_m1: "海表水溫",
+                d_m2: "即時波高",
+                d_m3: "水溫距平值",
+                d_m4: "資料同步率",
+                
+                // Pubs
+                sec_title_pub: "施政白皮書與國際出版品",
+                pub1_bt: "國家海洋政策白皮書",
+                pub1_t: "國家海洋政策白皮書",
+                pub1_d: "引領跨部會海洋法制統合、深耕藍色經濟繁榮、保障永續安全的最上位政策藍圖。",
+                
+                pub2_bt: "海洋委員會英文季刊",
+                pub2_t: "海洋委員會英文季刊 (Quarterly)",
+                pub2_d: "匯集台灣及亞太最頂尖的海洋研究成果、跨國交流紀實、高階政策進程之英文期刊。",
+                
+                pub3_bt: "印太海廢治理工作簡報",
+                pub3_t: "印太海廢治理中長程計畫成果報告",
+                pub3_d: "記載台灣跨國海廢清除技術輸出、循環材料研發實績與國際對話成果的專題簡報。",
+                
+                pub_btn: "下載 PDF 文宣介紹",
+                
+                // Form / Connect
+                conn_b: "展位自助服務區",
+                conn_t: "索取完整研究報告及國際合作洽談",
+                conn_d: "現場人手精簡，若我們因進行外交拜會或發言暫時不在展位，非常歡迎您填寫電子名片，我們將自動寄送電子簡報、英文季刊以及未來的跨國合作專案企劃給您。",
+                f_name: "姓名 / 職稱 (Name & Title)",
+                f_org: "任職單位 / 代表團 (Organization)",
+                f_email: "聯絡信箱 (Professional Email)",
+                f_msg: "希望索取的資料或國際合作提案內容",
+                f_btn: "傳送數位名片",
+                
+                // Footer
+                motto: "「安全守護、繁榮海洋、鏈結國際」—— 專注於全球最高水準之海洋科學合作與治理機制。",
+                share_t: "分享此線上數位展廳",
+                share_d: "還有其他同事待會要參觀？直接掃描此碼，即可將所有數位施政成果報告直接帶走閱讀。"
+            }
+        };
+
+        function toggleLanguage() {
+            currentLang = currentLang === 'en' ? 'tc' : 'en';
+            updateContent();
+        }
+
+        function updateContent() {
+            const data = langData[currentLang];
+            
+            // Core DOM updates
+            document.getElementById('nav-subtitle').textContent = data.subtitle;
+            document.getElementById('nav-link-init').textContent = data.nav_init;
+            document.getElementById('nav-link-media').textContent = data.nav_media;
+            document.getElementById('nav-link-ai').textContent = data.nav_ai;
+            document.getElementById('nav-link-data').textContent = data.nav_data;
+            document.getElementById('nav-link-pub').textContent = data.nav_pub;
+            document.getElementById('lang-btn-text').textContent = data.lang_btn;
+            
+            document.getElementById('hero-badge').innerHTML = `<i class="fa-solid fa-circle-dot mr-1.5 text-xs animate-pulse"></i> ${data.badge}`;
+            document.getElementById('hero-title').innerHTML = data.title;
+            document.getElementById('hero-subtitle').textContent = data.hero_sub;
+            document.getElementById('hero-cta-ai').textContent = data.hero_cta_ai;
+            document.getElementById('hero-cta-1').textContent = data.hero_cta1;
+            
+            document.getElementById('metric-1').textContent = data.m1;
+            document.getElementById('metric-2-val').textContent = data.m2_val;
+            document.getElementById('metric-2').textContent = data.m2;
+            document.getElementById('metric-3-val').textContent = data.m3_val;
+            document.getElementById('metric-3').textContent = data.m3;
+            document.getElementById('metric-4-val').textContent = data.m4_val;
+            document.getElementById('metric-4').textContent = data.m4;
+            
+            document.getElementById('section-title-initiatives').textContent = data.sec_title_init;
+            
+            // Media Center Content
+            document.getElementById('media-badge').textContent = data.media_b;
+            document.getElementById('media-title').textContent = data.media_t;
+            document.getElementById('media-subtitle').textContent = data.media_s;
+            document.getElementById('v1-title').textContent = data.v1_t;
+            document.getElementById('v1-desc').textContent = data.v1_d;
+            document.getElementById('v2-title').textContent = data.v2_t;
+            document.getElementById('v2-desc').textContent = data.v2_d;
+            document.getElementById('v3-title').textContent = data.v3_t;
+            document.getElementById('v3-desc').textContent = data.v3_d;
+            document.getElementById('v4-title').textContent = data.v4_t;
+            document.getElementById('v4-desc').textContent = data.v4_d;
+
+            // AI Lab Content
+            document.getElementById('ai-lab-badge').textContent = data.ai_lab_b;
+            document.getElementById('ai-lab-title').textContent = data.ai_lab_t;
+            document.getElementById('ai-lab-subtitle').textContent = data.ai_lab_s;
+            
+            document.getElementById('generator-title').textContent = data.gen_t;
+            document.getElementById('generator-subtitle').textContent = data.gen_s;
+            document.getElementById('lbl-partner-region').textContent = data.lbl_partner;
+            document.getElementById('lbl-ocean-challenge').textContent = data.lbl_challenge;
+            document.getElementById('placeholder-text-blueprint').textContent = data.placeholder_bp;
+            document.getElementById('spinner-text-blueprint').textContent = data.spinner_bp;
+            document.getElementById('btn-generate-bp').textContent = data.btn_gen_bp;
+            document.getElementById('btn-copy-text').textContent = data.btn_copy;
+            
+            document.getElementById('advisor-title').textContent = data.adv_t;
+            document.getElementById('advisor-subtitle').textContent = data.adv_s;
+            document.getElementById('bot-greeting').textContent = data.bot_greet;
+            document.getElementById('chat-input').placeholder = data.chat_placeholder;
+            
+            document.getElementById('sugg-q1').textContent = data.sugg1;
+            document.getElementById('sugg-q2').textContent = data.sugg2;
+            document.getElementById('sugg-q3').textContent = data.sugg3;
+
+            // Cards
+            document.getElementById('card1-title').textContent = data.c1_t;
+            document.getElementById('card1-desc').textContent = data.c1_d;
+            document.getElementById('card1-sub').textContent = data.c1_s;
+            document.getElementById('read-more-btn-1').textContent = data.read_more;
+            
+            document.getElementById('card2-title').textContent = data.c2_t;
+            document.getElementById('card2-desc').textContent = data.c2_d;
+            document.getElementById('card2-sub').textContent = data.c2_s;
+            document.getElementById('read-more-btn-2').textContent = data.read_more;
+            
+            document.getElementById('card3-title').textContent = data.c3_t;
+            document.getElementById('card3-desc').textContent = data.c3_d;
+            document.getElementById('card3-sub').textContent = data.c3_s;
+            document.getElementById('read-more-btn-3').textContent = data.read_more;
+            
+            document.getElementById('card4-title').textContent = data.c4_t;
+            document.getElementById('card4-desc').textContent = data.c4_d;
+            document.getElementById('card4-sub').textContent = data.c4_s;
+            document.getElementById('read-more-btn-4').textContent = data.read_more;
+            
+            // Dashboard
+            document.getElementById('dash-badge').textContent = data.d_b;
+            document.getElementById('dash-title').textContent = data.d_t;
+            document.getElementById('dash-desc').textContent = data.d_d;
+            document.getElementById('dash-feat1').textContent = data.d_f1;
+            document.getElementById('dash-feat2').textContent = data.d_f2;
+            document.getElementById('dash-m1').textContent = data.d_m1;
+            document.getElementById('dash-m2').textContent = data.d_m2;
+            document.getElementById('dash-m3').textContent = data.d_m3;
+            document.getElementById('dash-m4').textContent = data.d_m4;
+            
+            // Publications
+            document.getElementById('section-title-pub').textContent = data.sec_title_pub;
+            document.getElementById('pub1-booktitle').textContent = data.pub1_bt;
+            document.getElementById('pub1-title').textContent = data.pub1_t;
+            document.getElementById('pub1-desc').textContent = data.pub1_d;
+            
+            document.getElementById('pub2-booktitle').textContent = data.pub2_bt;
+            document.getElementById('pub2-title').textContent = data.pub2_t;
+            document.getElementById('pub2-desc').textContent = data.pub2_d;
+            
+            document.getElementById('pub3-booktitle').textContent = data.pub3_bt;
+            document.getElementById('pub3-title').textContent = data.pub3_t;
+            document.getElementById('pub3-desc').textContent = data.pub3_d;
+            
+            document.getElementById('pub-dl-btn-1').textContent = data.pub_btn;
+            document.getElementById('pub-dl-btn-2').textContent = data.pub_btn;
+            document.getElementById('pub-dl-btn-3').textContent = data.pub_btn;
+            
+            // Connect Form
+            document.getElementById('conn-badge').textContent = data.conn_b;
+            document.getElementById('conn-title').textContent = data.conn_t;
+            document.getElementById('conn-desc').textContent = data.conn_d;
+            document.getElementById('form-label-name').textContent = data.f_name;
+            document.getElementById('form-label-org').textContent = data.f_org;
+            document.getElementById('form-label-email').textContent = data.f_email;
+            document.getElementById('form-label-msg').textContent = data.f_msg;
+            document.getElementById('form-btn-text').textContent = data.f_btn;
+            
+            // Footer
+            document.getElementById('footer-motto').textContent = data.motto;
+            document.getElementById('qr-box-title').textContent = data.share_t;
+            document.getElementById('qr-box-desc').textContent = data.share_d;
+        }
+
+        // Live Simulated Data Feed updates
+        setInterval(() => {
+            const tempVal = (24.5 + Math.random() * 0.6).toFixed(1);
+            const waveVal = (1.3 + Math.random() * 0.4).toFixed(2);
+            document.getElementById('temp-val').textContent = `${tempVal}°C`;
+            document.getElementById('wave-val').textContent = `${waveVal}m`;
+            
+            // Dynamic heights for terminal graphs
+            for (let i = 1; i <= 7; i++) {
+                const bar = document.getElementById(`bar${i}`);
+                if (bar) {
+                    bar.style.height = `${Math.floor(Math.random() * 50) + 40}%`;
+                }
+            }
+        }, 3000);
+
+        // Toast Messages
+        function showToast(text) {
+            const toast = document.getElementById('toast');
+            document.getElementById('toast-text').textContent = text;
+            toast.classList.remove('translate-y-24', 'opacity-0');
+            toast.classList.add('translate-y-0', 'opacity-100');
+            setTimeout(() => {
+                toast.classList.remove('translate-y-0', 'opacity-100');
+                toast.classList.add('translate-y-24', 'opacity-0');
+            }, 3500);
+        }
+
+        // 下載檔案控制器（在這裡貼上您的雲端下載網址）
+        function simulateDownload(docName) {
+            let actualDownloadUrl = "";
+
+            if (docName === 'National Ocean Policy White Paper') {
+                actualDownloadUrl = "https://your-google-drive-link-for-white-paper.pdf"; 
+            } else if (docName === 'OAC Quarterly Journal') {
+                actualDownloadUrl = "https://your-google-drive-link-for-quarterly.pdf";   
+            } else if (docName === 'Indo-Pacific Marine Debris Initiative') {
+                actualDownloadUrl = "https://your-google-drive-link-for-debris.pdf";      
+            }
+
+            const msg = currentLang === 'en' 
+                ? `Initiated download for: "${docName}" Brochure.` 
+                : `已開始下載：【${docName}】施政手冊。`;
+            showToast(msg);
+
+            if (actualDownloadUrl && actualDownloadUrl !== "") {
+                setTimeout(() => {
+                    window.open(actualDownloadUrl, '_blank');
+                }, 1000);
+            }
+        }
+
+        // Digital Card Submission Action
+        function handleFormSubmit(event) {
+            event.preventDefault();
+            const msg = currentLang === 'en'
+                ? "Digital card submitted successfully! We will follow up shortly."
+                : "電子名片傳送成功！海委會代表將盡快與您聯絡。";
+            showToast(msg);
+            document.getElementById('contact-form').reset();
+        }
+
+        // 1. ✨ AI Cooperation Blueprint Generator powered by Gemini API
+        let latestBlueprintText = "";
+
+        async function generateBlueprint() {
+            const partner = document.getElementById('partner-region').value;
+            const challenge = document.getElementById('ocean-challenge').value;
+            
+            const spinner = document.getElementById('blueprint-spinner');
+            const placeholder = document.getElementById('blueprint-placeholder');
+            const content = document.getElementById('blueprint-content');
+            
+            placeholder.classList.add('hidden');
+            content.classList.add('hidden');
+            spinner.classList.remove('hidden');
+
+            const queryPrompt = `Based on the Ocean Affairs Council Taiwan's policy framework (especially OECMs and WRI sea turtle network established since 2022), generate a detailed Multilateral Bilateral Joint Action Project Briefing Proposal.
+Partner: ${partner}
+Challenge Area: ${challenge}
+
+Structure your answer with:
+1. Executive Initiative Title (Diplomatic and formal)
+2. Strategic Objective (Aligned with 30x30, WRI rescue operations, marine circular loop, or NODASS digital twin)
+3. Action Plan Phases (Detailing scientific workshops, pilot site deployments, and open API integrations)
+4. Expected Outcomes (With quantified indicators matching global benchmarks)
+
+Respond in highly professional, diplomatic, and executive English.`;
+
+            const url = `https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash-preview-09-2025:generateContent?key=${apiKey}`;
+            const payload = {
+                contents: [{ parts: [{ text: queryPrompt }] }],
+                systemInstruction: { parts: [{ text: systemPrompt }] }
+            };
+
+            try {
+                const result = await fetchGeminiWithRetry(url, payload);
+                const text = result.candidates?.[0]?.content?.parts?.[0]?.text;
+                if (text) {
+                    latestBlueprintText = text;
+                    content.innerHTML = `<p class="font-bold text-teal-400 mb-2">✨ Taiwan (ROC) - ${partner} Ocean Initiative</p>` + 
+                                         `<div class="prose prose-invert text-xs space-y-2">${text.replace(/\n/g, '<br>')}</div>`;
+                    spinner.classList.add('hidden');
+                    content.classList.remove('hidden');
+                    showToast(currentLang === 'en' ? "Blueprint generated!" : "合作倡議書生成完畢！");
+                } else {
+                    throw new Error("Empty response from API");
+                }
+            } catch (err) {
+                spinner.classList.add('hidden');
+                placeholder.classList.remove('hidden');
+                showToast(currentLang === 'en' ? "Connection error. Please retry." : "網路傳輸異常，請重試。");
+            }
+        }
+
+        function copyBlueprint() {
+            if (!latestBlueprintText) {
+                showToast(currentLang === 'en' ? "No blueprint generated yet!" : "尚未生成任何倡議書內容。");
+                return;
+            }
+            const textarea = document.createElement("textarea");
+            textarea.value = latestBlueprintText;
+            document.body.appendChild(textarea);
+            textarea.select();
+            try {
+                document.execCommand('copy');
+                const btnCopy = document.getElementById('btn-copy-text');
+                btnCopy.textContent = langData[currentLang].btn_copied;
+                setTimeout(() => {
+                    btnCopy.textContent = langData[currentLang].btn_copy;
+                }, 2000);
+                showToast(currentLang === 'en' ? "Copied to clipboard!" : "已成功複製至剪貼簿！");
+            } catch (err) {
+                showToast("Clipboard write failed");
+            }
+            document.body.removeChild(textarea);
+        }
+
+        // 2. ✨ AI Chatbot Advisor Terminal
+        async function sendChatMessage() {
+            const input = document.getElementById('chat-input');
+            const messageText = input.value.trim();
+            if (!messageText) return;
+
+            appendMessage(messageText, 'user');
+            input.value = "";
+
+            // Add loading bot message
+            const loadingId = "loading-" + Date.now();
+            appendLoadingMessage(loadingId);
+
+            const url = `https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash-preview-09-2025:generateContent?key=${apiKey}`;
+            const payload = {
+                contents: [{ parts: [{ text: messageText }] }],
+                systemInstruction: { parts: [{ text: systemPrompt }] }
+            };
+
+            try {
+                const result = await fetchGeminiWithRetry(url, payload);
+                const reply = result.candidates?.[0]?.content?.parts?.[0]?.text || "No reply generated.";
+                removeLoadingMessage(loadingId);
+                appendMessage(reply, 'bot');
+            } catch (error) {
+                removeLoadingMessage(loadingId);
+                appendMessage(currentLang === 'en' 
+                    ? "Apologies, my satellite feed is experiencing minor lag. Please try submitting again shortly." 
+                    : "非常抱歉，線上雲端通訊出現些許遲延，請您稍候再試。", 'bot');
+            }
+        }
+
+        function handleChatKeydown(event) {
+            if (event.key === 'Enter') {
+                sendChatMessage();
+            }
+        }
+
+        function sendQuickQuery(queryText) {
+            document.getElementById('chat-input').value = queryText;
+            sendChatMessage();
+        }
+
+        function appendMessage(text, sender) {
+            const chatBox = document.getElementById('chat-box');
+            const bubble = document.createElement('div');
+            bubble.className = "flex items-start space-x-2.5";
+            
+            if (sender === 'user') {
+                bubble.innerHTML = `
+                    <div class="flex items-start space-x-2.5 justify-end w-full">
+                        <div class="bg-teal-400 text-navy-900 p-3 rounded-2xl rounded-tr-none max-w-[85%] leading-relaxed font-semibold">
+                            ${text}
+                        </div>
+                        <div class="w-7 h-7 rounded-lg bg-navy-800 border border-white/10 flex items-center justify-center text-teal-400 text-xs shrink-0">
+                            <i class="fa-solid fa-user"></i>
+                        </div>
+                    </div>
+                `;
+            } else {
+                bubble.innerHTML = `
+                    <div class="w-7 h-7 rounded-lg bg-teal-400 flex items-center justify-center text-navy-900 text-xs font-bold shrink-0">
+                        <i class="fa-solid fa-robot"></i>
+                    </div>
+                    <div class="bg-white/5 border border-white/10 p-3 rounded-2xl rounded-tl-none max-w-[85%] text-gray-300 leading-relaxed">
+                        ${text.replace(/\n/g, '<br>')}
+                    </div>
+                `;
+            }
+            chatBox.appendChild(bubble);
+            chatBox.scrollTop = chatBox.scrollHeight;
+        }
+
+        // Initialize state language on page load
+        window.addEventListener('DOMContentLoaded', () => {
+            updateContent();
+        });
+
+        function appendLoadingMessage(id) {
+            const chatBox = document.getElementById('chat-box');
+            const loadingBubble = document.createElement('div');
+            loadingBubble.id = id;
+            loadingBubble.className = "flex items-start space-x-2.5";
+            loadingBubble.innerHTML = `
+                <div class="w-7 h-7 rounded-lg bg-teal-400 flex items-center justify-center text-navy-900 text-xs font-bold shrink-0">
+                    <i class="fa-solid fa-robot"></i>
+                </div>
+                <div class="bg-white/5 border border-white/15 p-3 rounded-2xl rounded-tl-none text-gray-400 flex items-center space-x-2">
+                    <span class="animate-pulse">Consulting NODASS deep brain...</span>
+                    <i class="fa-solid fa-ellipsis-h animate-bounce text-teal-400"></i>
+                </div>
+            `;
+            chatBox.appendChild(loadingBubble);
+            chatBox.scrollTop = chatBox.scrollHeight;
+        }
+
+        function removeLoadingMessage(id) {
+            const bubble = document.getElementById(id);
+            if (bubble) bubble.remove();
+        }
+
+        // Interactive Interactive Information Modal (Dynamic Content Pop-up)
+        const modalContent = {
+            oecm: {
+                en: `
+                    <div class="flex items-center space-x-3 mb-4">
+                        <div class="w-10 h-10 rounded-xl bg-emerald-500/10 flex items-center justify-center text-emerald-400 text-lg">
+                            <i class="fa-solid fa-seedling"></i>
+                        </div>
+                        <h4 class="text-xl font-bold text-white">Marine Biodiversity, OECM & MARN</h4>
+                    </div>
+                    <p class="text-sm text-gray-300 leading-relaxed mb-4">
+                        Taiwan operates <b>71 Marine Protected Areas (MPAs)</b> representing <b>8.39%</b> of our territorial waters. Under the <b>"30x30"</b> mandate, OAC expanded beyond traditional zones using OECMs and the <b>Marine Animal Rescue Network (MARN)</b>.
+                    </p>
+                    <div class="bg-navy-900/50 p-4 rounded-xl space-y-3 border border-white/5">
+                        <h5 class="text-xs font-bold uppercase tracking-wider text-teal-400">Strategic Achievements</h5>
+                        <ul class="text-xs text-gray-400 space-y-2 list-disc pl-4 leading-relaxed">
+                            <li>Supported OAC's MARN sea turtle & cetacean professional rescue network to avoid construction & ocean sound impacts.</li>
+                            <li>Surveying Taiwan’s ecosystems and developing active preservation plans for critical corals, whale dolphins, sea-birds, and giant clams.</li>
+                            <li>Combatted Crown-of-thorns starfish (棘冠海星) outbreaks through systematic citizen-scientific dives.</li>
+                        </ul>
+                    </div>
+                    <!-- Direct Link Video Embedding -->
+                    <div class="mt-4 border-t border-white/10 pt-4">
+                        <p class="text-xs text-teal-400 font-semibold mb-2">🎬 Featured English Video</p>
+                        <a href="https://www.youtube.com/watch?v=jeQSwJZu8oc" target="_blank" class="flex items-center space-x-2 text-xs text-white bg-teal-400/10 hover:bg-teal-400/20 p-2.5 rounded-xl border border-teal-400/20 transition">
+                            <i class="fa-solid fa-circle-play text-teal-400"></i>
+                            <span>Watch MARN Sea Turtle Conservation Video</span>
+                        </a>
+                    </div>
+                `,
+                tc: `
+                    <div class="flex items-center space-x-3 mb-4">
+                        <div class="w-10 h-10 rounded-xl bg-emerald-500/10 flex items-center justify-center text-emerald-400 text-lg">
+                            <i class="fa-solid fa-seedling"></i>
+                        </div>
+                        <h4 class="text-xl font-bold text-white">海洋生物多樣性、OECMs 與 MARN 救援</h4>
+                    </div>
+                    <p class="text-sm text-gray-300 leading-relaxed mb-4">
+                        台灣目前設有 <b>71 處海洋保護區</b>，面積佔海域 <b>8.39%</b>。在國際 30x30 保育框架下，海委會更導入「其他有效地區保育措施（OECMs）」指認認定，並結合<b>「海洋動物救援網 (MARN)」</b>安全網絡。
+                    </p>
+                    <div class="bg-navy-900/50 p-4 rounded-xl space-y-3 border border-white/5">
+                        <h5 class="text-xs font-bold uppercase tracking-wider text-teal-400">施政與科研亮點</h5>
+                        <ul class="text-xs text-gray-400 space-y-2 list-disc pl-4 leading-relaxed">
+                            <li>推動 MARN 生態網絡：與各地漁民組織、海管處合作，為擱淺或誤捕海龜及鯨豚建立極速救治與回放機制。</li>
+                            <li>擬定中華白海豚、海鳥、硨磲貝及珊瑚等保育計畫，落實沿海珊瑚復育及棘冠海星移除工作。</li>
+                            <li>制定賞鯨等友善海洋生物互動指引，同時針對離岸風電或海底施工提供「海洋保育觀察員」即時監看機制。</li>
+                        </ul>
+                    </div>
+                    <div class="mt-4 border-t border-white/10 pt-4">
+                        <p class="text-xs text-teal-400 font-semibold mb-2">🎬 官方推薦英文影片</p>
+                        <a href="https://www.youtube.com/watch?v=jeQSwJZu8oc" target="_blank" class="flex items-center space-x-2 text-xs text-white bg-teal-400/10 hover:bg-teal-400/20 p-2.5 rounded-xl border border-teal-400/20 transition">
+                            <i class="fa-solid fa-circle-play text-teal-400"></i>
+                            <span>觀看海龜保育與 MARN 救援網影片 (英文版)</span>
+                        </a>
+                    </div>
+                `
+            },
+            debris: {
+                en: `
+                    <div class="flex items-center space-x-3 mb-4">
+                        <div class="w-10 h-10 rounded-xl bg-blue-500/10 flex items-center justify-center text-blue-400 text-lg">
+                            <i class="fa-solid fa-ship"></i>
+                        </div>
+                        <h4 class="text-xl font-bold text-white">Sustainable Fisheries & Circular Economy</h4>
+                    </div>
+                    <p class="text-sm text-gray-300 leading-relaxed mb-4">
+                        OAC is driving global circular solutions by recycling <b>372,367 metric tons</b> of marine debris. We couple this with progressive fisheries policies and bycatch protection models.
+                    </p>
+                    <div class="bg-navy-900/50 p-4 rounded-xl space-y-3 border border-white/5">
+                        <h5 class="text-xs font-bold uppercase tracking-wider text-teal-400">Program Action Points</h5>
+                        <ul class="text-xs text-gray-400 space-y-2 list-disc pl-4 leading-relaxed">
+                            <li><b>Bycatch Mitigation:</b> Implementing escape devices and eco-compensation rewards to encourage fishers to report and protect mammals and seabirds.</li>
+                            <li><b>Marine Debris Loop:</b> Established circular coalitions to upcycle retrieved plastic ghost nets into high-quality textiles.</li>
+                            <li><b>Port Waste Management:</b> Deployed cleanup materials across fishing harbors to completely eradicate marine plastic flows.</li>
+                        </ul>
+                    </div>
+                    <div class="mt-4 border-t border-white/10 pt-4">
+                        <p class="text-xs text-teal-400 font-semibold mb-2">🎬 Featured English Video</p>
+                        <a href="https://www.youtube.com/watch?v=ALX_7Xp5rEc&t=1s" target="_blank" class="flex items-center space-x-2 text-xs text-white bg-teal-400/10 hover:bg-teal-400/20 p-2.5 rounded-xl border border-teal-400/20 transition">
+                            <i class="fa-solid fa-circle-play text-teal-400"></i>
+                            <span>Watch Fishing Net Recycling Tutorial</span>
+                        </a>
+                    </div>
+                `,
+                tc: `
+                    <div class="flex items-center space-x-3 mb-4">
+                        <div class="w-10 h-10 rounded-xl bg-blue-500/10 flex items-center justify-center text-blue-400 text-lg">
+                            <i class="fa-solid fa-ship"></i>
+                        </div>
+                        <h4 class="text-xl font-bold text-white">永續漁業、污染防治與循環經濟</h4>
+                    </div>
+                    <p class="text-sm text-gray-300 leading-relaxed mb-4">
+                        推動生態系統基礎管理法（EBM）並完成 <b>372,367 公噸</b> 海岸廢棄物清除與100%循環再生。同時健全海洋污染緊急防護機制，防範近海漁業資源枯竭。
+                    </p>
+                    <div class="bg-navy-900/50 p-4 rounded-xl space-y-3 border border-white/5">
+                        <h5 class="text-xs font-bold uppercase tracking-wider text-teal-400">治理成果細節</h5>
+                        <ul class="text-xs text-gray-400 space-y-2 list-disc pl-4 leading-relaxed">
+                            <li><b>混獲忌避機制：</b> 推動漁船防混獲設備與「生態補償制度」，漁民自主回報鯨豚或海龜誤捕並給予獎勵。</li>
+                            <li><b>海洋廢棄物再利用：</b> 設立海廢循環回收中長程計劃，回收廢棄漁網與海藻纖維生產高規紡織品。</li>
+                            <li><b>核定污染應變：</b> 109年核定《重大海洋污染緊急應變計畫》，於 2024 年成功應變處理 20 起以上颱風船艦擱淺溢油事故。</li>
+                        </ul>
+                    </div>
+                    <div class="mt-4 border-t border-white/10 pt-4">
+                        <p class="text-xs text-teal-400 font-semibold mb-2">🎬 官方推薦英文影片</p>
+                        <a href="https://www.youtube.com/watch?v=ALX_7Xp5rEc&t=1s" target="_blank" class="flex items-center space-x-2 text-xs text-white bg-teal-400/10 hover:bg-teal-400/20 p-2.5 rounded-xl border border-teal-400/20 transition">
+                            <i class="fa-solid fa-circle-play text-teal-400"></i>
+                            <span>觀看海廢漁網回收再生影片 (英文版)</span>
+                        </a>
+                    </div>
+                `
+            },
+            challenge: {
+                en: `
+                    <div class="flex items-center space-x-3 mb-4">
+                        <div class="w-10 h-10 rounded-xl bg-purple-500/10 flex items-center justify-center text-purple-400 text-lg">
+                            <i class="fa-solid fa-graduation-cap"></i>
+                        </div>
+                        <h4 class="text-xl font-bold text-white">Ocean Literacy, Culture & Communities</h4>
+                    </div>
+                    <p class="text-sm text-gray-300 leading-relaxed mb-4">
+                        Cultivating deeper global ocean appreciation through scientific youth challenges and local community-led guardianship.
+                    </p>
+                    <div class="bg-navy-900/50 p-4 rounded-xl space-y-3 border border-white/5">
+                        <h5 class="text-xs font-bold uppercase tracking-wider text-teal-400">Literacy & Tourism Pillars</h5>
+                        <ul class="text-xs text-gray-400 space-y-2 list-disc pl-4 leading-relaxed">
+                            <li><b>Youth Ocean Challenge:</b> Global student sandbox paired with the UN's youth-led science decade.</li>
+                            <li><b>Community Stewardship:</b> Funding local ocean patrol units to protect beaches and turtle nesting environments.</li>
+                            <li><b>Eco-Tourism Guidelines:</b> Friendly whale watching manuals, along with monitoring sunscreen and organotin pollutants at key marine tourist spots.</li>
+                        </ul>
+                    </div>
+                    <div class="mt-4 border-t border-white/10 pt-4">
+                        <p class="text-xs text-teal-400 font-semibold mb-2">🎬 Featured English Video</p>
+                        <a href="https://www.youtube.com/watch?v=i_EvGZbq_qw&t=125s" target="_blank" class="flex items-center space-x-2 text-xs text-white bg-teal-400/10 hover:bg-teal-400/20 p-2.5 rounded-xl border border-teal-400/20 transition">
+                            <i class="fa-solid fa-circle-play text-teal-400"></i>
+                            <span>Watch Little Tern Conservation Animation</span>
+                        </a>
+                    </div>
+                `,
+                tc: `
+                    <div class="flex items-center space-x-3 mb-4">
+                        <div class="w-10 h-10 rounded-xl bg-purple-500/10 flex items-center justify-center text-purple-400 text-lg">
+                            <i class="fa-solid fa-graduation-cap"></i>
+                        </div>
+                        <h4 class="text-xl font-bold text-white">海洋通識、永續旅遊與社群守護</h4>
+                    </div>
+                    <p class="text-sm text-gray-300 leading-relaxed mb-4">
+                        引領國際青年與在地守護社群，將傳統用海智慧與當代科學融合，守護台灣珍貴的海岸線棲地。
+                    </p>
+                    <div class="bg-navy-900/50 p-4 rounded-xl space-y-3 border border-white/5">
+                        <h5 class="text-xs font-bold uppercase tracking-wider text-teal-400">亮點成果與管理</h5>
+                        <ul class="text-xs text-gray-400 space-y-2 list-disc pl-4 leading-relaxed">
+                            <li><b>友善旅遊指引：</b> 與賞鯨業者合作，推出友善賞鯨互動指引；並針對防曬乳對水質與生物的衝擊建立監控機制。</li>
+                            <li><b>在地守護計畫：</b> 輔導在地社群紀錄傳統用海智慧，設立沿海「小燕鷗巡守隊」與珊瑚保育前哨站，激發公民科學力量。</li>
+                            <li><b>Ocean Challenge：</b> 每年舉辦創新沙盒競賽，鼓勵全球青年學子為棘手海洋議題提出原型科技解方。</li>
+                        </ul>
+                    </div>
+                    <div class="mt-4 border-t border-white/10 pt-4">
+                        <p class="text-xs text-teal-400 font-semibold mb-2">🎬 官方推薦英文影片</p>
+                        <a href="https://www.youtube.com/watch?v=i_EvGZbq_qw&t=125s" target="_blank" class="flex items-center space-x-2 text-xs text-white bg-teal-400/10 hover:bg-teal-400/20 p-2.5 rounded-xl border border-teal-400/20 transition">
+                            <i class="fa-solid fa-circle-play text-teal-400"></i>
+                            <span>觀看瀕危小燕鷗保育動畫 (英文版)</span>
+                        </a>
+                    </div>
+                `
+            },
+            mda: {
+                en: `
+                    <div class="flex items-center space-x-3 mb-4">
+                        <div class="w-10 h-10 rounded-xl bg-amber-500/10 flex items-center justify-center text-amber-400 text-lg">
+                            <i class="fa-solid fa-microchip"></i>
+                        </div>
+                        <h4 class="text-xl font-bold text-white">Smart Maritime Domain Awareness (MDA)</h4>
+                    </div>
+                    <p class="text-sm text-gray-300 leading-relaxed mb-4">
+                        Combining state-of-the-art satellite networks and underwater AI nodes with environmental DNA (eDNA) research to monitor ecosystems and combat threats.
+                    </p>
+                    <div class="bg-navy-900/50 p-4 rounded-xl space-y-3 border border-white/5">
+                        <h5 class="text-xs font-bold uppercase tracking-wider text-teal-400">High-Tech Integration</h5>
+                        <ul class="text-xs text-gray-400 space-y-2 list-disc pl-4 leading-relaxed">
+                            <li><b>DNA & Telemetry:</b> Utilizing environmental DNA (eDNA) profiling and telemetry to trace endangered species migrations.</li>
+                            <li><b>Digital Twin:</b> Open portal NODASS contains 18.8B+ live points, enabling predictive sea-level rise and salinity hazard modeling.</li>
+                            <li><b>AI Oil Spill Patrol:</b> Direct drone sensor links to target illegal bilge dumping and forecast pollution dispersion paths.</li>
+                        </ul>
+                    </div>
+                    <div class="mt-4 border-t border-white/10 pt-4">
+                        <p class="text-xs text-teal-400 font-semibold mb-2">🎬 Featured English Video</p>
+                        <a href="https://www.youtube.com/watch?v=TWX-6kQRCtE&t=197s" target="_blank" class="flex items-center space-x-2 text-xs text-white bg-teal-400/10 hover:bg-teal-400/20 p-2.5 rounded-xl border border-teal-400/20 transition">
+                            <i class="fa-solid fa-circle-play text-teal-400"></i>
+                            <span>Watch Star Giant Coral Monitoring Video</span>
+                        </a>
+                    </div>
+                `,
+                tc: `
+                    <div class="flex items-center space-x-3 mb-4">
+                        <div class="w-10 h-10 rounded-xl bg-amber-500/10 flex items-center justify-center text-amber-400 text-lg">
+                            <i class="fa-solid fa-microchip"></i>
+                        </div>
+                        <h4 class="text-xl font-bold text-white">智慧海域安全資訊、科技監測與科研 (MDA)</h4>
+                    </div>
+                    <p class="text-sm text-gray-300 leading-relaxed mb-4">
+                        導入遙測技術、人工智慧與環境 DNA（eDNA）等前沿科研力量，全面建構系統性的海洋大數據時空分析庫。
+                    </p>
+                    <div class="bg-navy-900/50 p-4 rounded-xl space-y-3 border border-white/5">
+                        <h5 class="text-xs font-bold uppercase tracking-wider text-teal-400">核心科技應用</h5>
+                        <ul class="text-xs text-gray-400 space-y-2 list-disc pl-4 leading-relaxed">
+                            <li><b>環境與遙測 DNA：</b> 利用環境 DNA (eDNA) 與高維衛星監測，精確收集海洋生態與溫鹽變化軌跡。</li>
+                            <li><b>NODASS 大數據：</b> 開放 188 億筆海洋即時數據，向全球科研單位免費提供，攜手應對海平面上升與酸化危機。</li>
+                            <li><b>科技防污：</b> 整合無人載具 (UVs) 與遙測監測，主動偵測非法船舶偷排油污並建立擴散預警。</li>
+                        </ul>
+                    </div>
+                    <div class="mt-4 border-t border-white/10 pt-4">
+                        <p class="text-xs text-teal-400 font-semibold mb-2">🎬 官方推薦英文影片</p>
+                        <a href="https://www.youtube.com/watch?v=TWX-6kQRCtE&t=197s" target="_blank" class="flex items-center space-x-2 text-xs text-white bg-teal-400/10 hover:bg-teal-400/20 p-2.5 rounded-xl border border-teal-400/20 transition">
+                            <i class="fa-solid fa-circle-play text-teal-400"></i>
+                            <span>觀看海邊星星巨人與珊瑚監控影片 (英文版)</span>
+                        </a>
+                    </div>
+                `
+            }
+        };
+
+        function openModal(topic) {
+            const modal = document.getElementById('infoModal');
+            const contentArea = document.getElementById('modal-content-area');
+            
+            contentArea.innerHTML = modalContent[topic][currentLang];
+            modal.classList.remove('hidden');
+        }
+
+        function closeModal() {
+            document.getElementById('infoModal').classList.add('hidden');
+        }
+
+        // Close modal on background click
+        window.onclick = function(event) {
+            const modal = document.getElementById('infoModal');
+            if (event.target === modal) {
+                closeModal();
+            }
+        }
+    </script>
+</body>
+</html>
